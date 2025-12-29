@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+# keep only what you need
+data/games_details.csv
+data/ranking.csv
+data/players.csv
+data/teams.csv
+
+# no zips/videos in the repo
+*.zip
+*.7z
+*.mp4
+*.mov
